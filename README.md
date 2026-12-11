@@ -6,6 +6,10 @@ IT engineer from Belgrade. I build practical web applications and Windows tools 
 - **[Legata Troškovnik](https://legata.rs)** – SaaS for law offices: fee calculation by the official bar tariff (JSON rule engine), invoices, Word/PDF export, document OCR and full-text search. PHP 8.2 (custom MVC), PostgreSQL, Linux/nginx. *(private code)*
 - **FamilyGuard** – free parental-control Windows service in C#/.NET (DNS and HOSTS filtering), with a PHP backend. *(private code)*
 
+### Public projects
+- **[EstateDesk](https://github.com/milos-kostic/estatedesk)** – real-estate agency CRM in plain PHP 8 (custom MVC, SQLite): listings, buyers, market benchmarks, organizations and users, admin audit log, CSRF protection.
+- **[ai-text-corrector](https://github.com/milos-kostic/ai-text-corrector)** – AI-ready text correction REST API in Python/Flask: rule-based correctors behind a pluggable interface, with integration tests.
+
 ### Background
 3 years as a C/C++ systems programmer (network software), 13 years in ship repair as a foreman and procurement manager, maintenance electronics technician in a printing company.
 
