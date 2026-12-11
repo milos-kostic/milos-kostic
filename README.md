@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Miloš 👋
 
-<!--
-**milos-kostic/milos-kostic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT engineer from Belgrade. I build practical web applications and Windows tools that solve real business problems.
 
-Here are some ideas to get you started:
+### What I'm working on
+- **[Legata Troškovnik](https://legata.rs)** – SaaS for law offices: fee calculation by the official bar tariff (JSON rule engine), invoices, Word/PDF export, document OCR and full-text search. PHP 8.2 (custom MVC), PostgreSQL, Linux/nginx. *(private code)*
+- **FamilyGuard** – free parental-control Windows service in C#/.NET (DNS and HOSTS filtering), with a PHP backend. *(private code)*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Background
+3 years as a C/C++ systems programmer (network software), 13 years in ship repair as a foreman and procurement manager, maintenance electronics technician in a printing company.
+
+### Tech
+PHP · PostgreSQL · MySQL · JavaScript · C# / .NET · Python · Java · C/C++ · Linux · MS Access
+
+📫 Contact: kontakt@legata.rs
