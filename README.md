@@ -7,6 +7,7 @@ IT engineer from Belgrade. I build practical web applications and Windows tools 
 - **FamilyGuard** – free parental-control Windows service in C#/.NET (DNS and HOSTS filtering), with a PHP backend. *(private code)*
 
 ### Public projects
+- **[AI Invoice Extractor](https://github.com/milos-kostic/ai-invoice-extractor)** – turns invoices (digital PDFs, scans, photos) into Excel with automatic checks: totals, VAT, tax IDs, duplicates. Python, Tesseract OCR, optional AI mode, 30 tests.
 - **[EstateDesk](https://github.com/milos-kostic/estatedesk)** – real-estate agency CRM in plain PHP 8 (custom MVC, SQLite): listings, buyers, market benchmarks, organizations and users, admin audit log, CSRF protection.
 - **[ai-text-corrector](https://github.com/milos-kostic/ai-text-corrector)** – AI-ready text correction REST API in Python/Flask: rule-based correctors behind a pluggable interface, with integration tests.
 
@@ -16,4 +17,4 @@ IT engineer from Belgrade. I build practical web applications and Windows tools 
 ### Tech
 PHP · PostgreSQL · MySQL · JavaScript · C# / .NET · Python · Java · C/C++ · Linux · MS Access
 
-📫 Contact: kontakt@legata.rs
+📫 Contact: kontakt@legata.rs · Hire me on [Fiverr](https://www.fiverr.com/milos_kostic)
