@@ -1,4 +1,4 @@
-# Hi, I'm Miloš 👋
+# Hi, I'm Miloš
 
 IT engineer from Belgrade. I build practical web applications and Windows tools that solve real business problems.
 
