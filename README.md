@@ -1,6 +1,4 @@
-# Hi, I'm Miloš
-
-IT engineer from Belgrade. I build practical web applications and Windows tools that solve real business problems.
+# I'm IT engineer from Belgrade. I build practical web applications and Windows tools that solve real business problems.
 
 ### What I'm working on
 - **[Legata Troškovnik](https://legata.rs)** – SaaS for law offices: fee calculation by the official bar tariff (JSON rule engine), invoices, Word/PDF export, document OCR and full-text search. PHP 8.2 (custom MVC), PostgreSQL, Linux/nginx. *(private code)*
